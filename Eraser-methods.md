@@ -18,3 +18,7 @@ Erases the highest score in the scoreboard.
 void eraseLowest();
 ```
 Erases the lowest score in the scoreboard.
+```c++
+void clear();
+```
+Erases all the elements inside of the scoreboard.
