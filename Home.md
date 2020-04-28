@@ -6,7 +6,7 @@ Scoreboards in this library are based on the C++ standard library's _list_ class
 The scoreboards the user creates are objects of a _ScoreBoard_ class, which contains the following properties and methods:
 
 **Properties:**
-- isSortedMax2Min
+- bool isSortedMax2Min
 - list<float> *scores
 - list<float>::iterator iterator
 
