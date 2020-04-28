@@ -1,9 +1,16 @@
 # ScoreBoardLibrary
 
-**ScoreBoardLibrary** is a c++ library focused on the management of videogame highscore systems.
+**ScoreBoardLibrary** is a C++ library focused on the management of videogame highscore systems.
 
-It contains the following methods:
+Scoreboards in this library are based on the C++ standard library's _list_ class and use various of its methods.
+The scoreboards the user creates are objects of a _ScoreBoard_ class, which contains the following properties and methods:
 
+**Properties:**
+- isSortedMax2Min
+- list<float> *scores
+- list<float>::iterator iterator
+
+**Methods:**
 - ScoreBoard()
 - ~ScoreBoard()
 - void insert(float score)
