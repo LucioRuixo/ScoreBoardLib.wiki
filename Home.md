@@ -33,4 +33,4 @@ It contains the following methods:
 - list<float> getStdList()
 - list<float>::iterator getIterator()
 
-The methods are considered to be divided into 8 groups, which are explained in their respective pages in this wiki.
+The methods are considered to be divided into 9 groups, which are explained in their respective pages in this wiki.
