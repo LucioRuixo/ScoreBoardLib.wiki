@@ -17,7 +17,8 @@ Returns the value stored in the last position of the scoreboard, which depends o
 ```c++
 float getHighest();
 ```
-Returns the highest value stored in the last position of the scoreboard, which depends on its order.
+Returns the highest value in the scoreboard.
 ```c++
 float getLowest();
 ```
+Returns the lowest value in the scoreboard.
